@@ -1,0 +1,197 @@
+.student-grades-archive-main-containe {
+       width: 100%;
+        height: 100%;
+}
+
+    .breadcrumb {
+           display: flex;
+        align-items: center;
+    }
+
+    
+    .breadcrumb span {
+           margin: 10px;
+        font-size: 14px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: #0e0d0d69;
+    }
+
+
+    .my-header {
+        padding: 10px;
+        font-size: 25px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    /* ------------------ SEARCH BAR ------------------ */
+.search-bar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.search-bar input {
+    width: 300px;
+    height: 32px;
+    padding-left: 5px;
+    border-radius: 7px;
+    border: 1.2px solid rgb(255, 102, 0);
+}
+.student-grades-wrapper-container {
+      flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.student-grades-table {
+        width: 100%;
+    border-collapse: collapse;
+}
+
+.student-grades-table th {
+    color: gray;
+    top: 0;
+    z-index: 1;
+    font-size: 11px;
+    padding-bottom: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.student-grades-table  td {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.student-grades-table tr {
+    border-bottom: #7876765d 1px solid;
+    height: 50px;
+}
+
+.view-icon {
+    position: relative;
+    cursor: pointer;
+}
+
+.tooltip-text {
+    visibility: hidden;
+    background-color: #f1f1f1;
+    color: #f16800;
+    text-align: center;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+.view-icon:hover .tooltip-text {
+    visibility: visible;
+}
+
+/*close */
+
+.student-modal-m-container {
+  width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(94, 94, 94, 0.144);
+    z-index: 1000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.header-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-modal {
+    font-size: 20px;
+    cursor: pointer;
+    color: #555;
+}
+
+.close-modal:hover {
+    color: #000;
+}
+
+
+.student-modal-box {
+    width: 50%;
+    height: 90%;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column; /* VERY IMPORTANT */
+}
+
+.student-header {
+    font-size: 22px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.student-text {
+    padding-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.student-container-info {
+    width: 100%;
+    padding-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* two columns */
+    gap: 10px 40px; /* row gap | column gap */
+    padding-bottom: 20px;
+}
+
+.student-container-info span {
+    font-weight: 500;
+}
+
+.student-grades-wrapper {
+    flex: 1;                 /* mo take sa remaining space */
+    overflow-y: auto;        /* scroll ra diri */
+    padding: 10px 0;
+}
+
+.student-table-grades {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+.student-table-grades th {
+    position: sticky;
+    color: rgb(67, 65, 65);
+    top: 0;
+    z-index: 1000;
+    font-size: 11px;
+    padding-bottom: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.student-table-grades td {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.student-table-grades tr {
+    border-bottom: #7876765d 1px solid;
+    height: 40px;
+}

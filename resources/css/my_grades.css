@@ -1,0 +1,269 @@
+.my_grades-main-container {
+    width: 100%;
+    height: 100%;
+}
+
+.span {
+        display: flex;
+        align-items: center;
+    }
+
+    .span span {
+        margin: 10px;
+        font-size: 14px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: #0e0d0d69;
+    }
+
+    .my-header {
+        color: rgb(0, 0, 18);
+        padding: 10px;
+        font-size: 25px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    .search-bar {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: right;
+        padding: 20px;
+    }
+
+    .search-bar input {
+            width: 400px;
+            height: 35px;
+            padding-left: 5px;
+            border-radius: 7px;
+            border: none;
+            box-shadow: 0px 0px 4px 0px;
+    }
+
+
+    .my_grades-container-box {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        gap: 20px;
+        flex-wrap: wrap;
+        padding-top: 10px;
+        padding: 10px;
+    }
+
+    .my-grades-box {
+        padding-bottom: 10px;
+        width: 350px;
+        height: max-content;
+        box-shadow: 0px 0px 5px 0px gray;
+        border-radius: 12px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    .my-class-header {
+        width: 100%;
+        height: 110px;
+        border-bottom: 1px solid gray;
+    }
+
+    .my-c {
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    .subheader {
+        padding-left: 20px;
+        font-size: 24px;
+    }
+
+    .middle-c {
+    line-height: 1.2; /* adds vertical spacing between lines */
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.middle-c span {
+    margin-left: 10px;
+    display: block; /* ensures each span takes its own line */
+    margin-bottom: 6px; /* adds extra spacing between lines */
+    font-size: 13px; /* optional, for better readability */
+}
+
+
+
+.bottom-c {
+    width: 100%;
+    border-top: 1px solid gray;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column; /* 👈 Makes items stack vertically */
+    gap: 5px; /* optional spacing between spans */
+}
+
+.bottom-c span {
+    font-size: 13px;
+    padding-left: 10px;
+}
+
+.icon-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    border-top: 1px solid gray;
+    padding-top: 20px;
+}
+
+.icon-container i {
+    padding-right: 30px;
+    font-size: 22px;
+}
+
+.icon-container {
+    display: flex;
+    gap: 15px;
+}
+
+/* Tooltip wrapper */
+.icon {
+    position: relative;
+    cursor: pointer;
+    display: inline-block;
+}
+
+/* Tooltip text */
+.icon::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(65, 65, 65);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 10px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.2s ease;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Show tooltip on hover */
+.icon:hover::after {
+    opacity: 1;
+}
+
+.view-icon i {
+    color: rgb(225, 54, 2);
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+    .select-container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .select-info {
+        width: 48%;
+    }
+
+    .search-bar input {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .grade-table-container {
+        width: 100%;
+        overflow-x: auto;
+        display: block;
+    }
+
+    .grades-wrapper-container {
+        overflow-x: auto;
+    }
+
+    canvas#gradesChart {
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .main-container {
+        padding: 10px;
+    }
+
+    .breadcrumb {
+        font-size: 12px;
+    }
+
+    .my-header {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .select-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .select-info {
+        width: 100%;
+    }
+
+    .select-info label {
+        font-size: 14px;
+    }
+
+    .select-info select {
+        width: 100%;
+    }
+
+    .searchBtn {
+        width: 100%;
+    }
+
+    .grade-table-container {
+        font-size: 13px;
+        min-width: 600px; /* keeps table structure */
+    }
+
+    .grades-wrapper-container {
+        overflow-x: auto;
+    }
+
+    canvas#gradesChart {
+        width: 100% !important;
+        height: auto !important;
+    }
+}
+
+
+/* Small Phones */
+@media (max-width: 480px) {
+
+    .my-header {
+        font-size: 18px;
+    }
+
+    .grade-table-container {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+}

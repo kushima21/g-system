@@ -1,0 +1,275 @@
+.my-class-archived-main-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding-top: 95px; /* 45px navbar + 50px header */
+}
+
+/* Fixed Header Container */
+.fixed-header {
+    position: fixed;
+    top: 45px; /* Position below navbar */
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #e9ecef;
+    z-index: 999; /* Below navbar (1000) but above content */
+    transition: left 0.3s ease, width 0.3s ease;
+}
+
+/* Breadcrumb Section */
+.breadcrumb-section {
+    display: flex;
+    align-items: center;
+    padding: 8px 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.breadcrumb-section span {
+    margin: 5px;
+    font-size: 14px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #0e0d0d69;
+}
+
+/* Dark mode for fixed header */
+body.dark-mode .fixed-header {
+    background: #1a1a2e;
+    border-bottom: 1px solid #40407a;
+}
+
+body.dark-mode .breadcrumb-section {
+    background: #16213e;
+    border-bottom: 1px solid #40407a;
+}
+
+body.dark-mode .breadcrumb-section span {
+    color: #fff;
+}
+
+/* Adjust header when sidebar is collapsed */
+.sidebar-main-container.collapsed ~ .rightbar-main-container .fixed-header {
+    left: 70px;
+    width: calc(100% - 70px);
+}
+
+/* Adjust header when sidebar is hidden */
+.sidebar-main-container.hidden ~ .rightbar-main-container .fixed-header {
+    left: 0;
+    width: 100%;
+}
+
+/* Adjust header based on navbar state */
+body:not(.sidebar-collapsed) .fixed-header {
+    left: 300px;
+    width: calc(100% - 300px);
+}
+
+body.sidebar-collapsed .fixed-header {
+    left: 70px;
+    width: calc(100% - 70px);
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    color: #0e0d0d69;
+}
+
+.my-header {
+    padding: 10px 0;
+    font-size: 25px;
+}
+
+.folder {
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #f5f5f5;
+}
+
+.folder:hover {
+    background-color: #e0e0e0;
+}
+
+.folder-content {
+    display: none;
+    margin-left: 20px;
+    border-left: 2px solid #ccc;
+    padding-left: 10px;
+}
+
+.grade-archive-view {
+    width: 80%;
+    max-height: 85%;
+    box-shadow: 0px 0px 5px;
+    position: fixed;
+    background: #fff;
+    border-radius: 10px;
+    overflow-y: scroll;
+    display: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+}
+
+.a-header-close {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-icon {
+    cursor: pointer;
+    font-size: 20px;
+    color: #444;
+}
+
+.close-icon:hover {
+    color: red;
+}
+
+.acad-details, .acad-container {
+    padding: 10px 0;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+th {
+    font-size: 13px;
+}
+
+td {
+    font-size: 14px;
+}
+.i-header {
+    padding-top: 10px;
+        font-family: 'Lucida Sans', sans-serif;
+
+    font-size: 14px;
+    padding-bottom: 10px;
+}
+
+.d-header {
+    padding-top: 8px;
+        font-family: 'Lucida Sans', sans-serif;
+    font-size: 13.5px;
+    padding-bottom: 8px;
+}
+
+.s-header {
+    padding-top: 5px;
+    font-family: 'Lucida Sans', sans-serif;
+    font-size: 13px;
+    padding-bottom: 5px;
+}
+
+.gBtn {
+    border: 1px solid #009a17;
+    color: rgb(0, 55, 3);
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 15px;
+    width: 150px;
+}
+
+.my-header {
+    padding: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.class-archive-container {
+    padding-top: 10px;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+.classes-main-container {
+        padding-top: 140px; /* give more space for fixed header */
+    }
+
+    .fixed-header {
+        position: absolute;
+        top: 0;
+        left: 0 !important;
+        width: 100% !important;
+    }
+
+    body:not(.sidebar-collapsed) .fixed-header,
+    body.sidebar-collapsed .fixed-header {
+        left: 0 !important;
+        width: 100% !important;
+    }
+
+    .breadcrumb-section {
+        flex-wrap: wrap;
+        font-size: 12px;
+    }
+
+    .my-header {
+        font-size: 20px;
+    }
+
+
+    /* Folder spacing adjust */
+    .folder {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .folder-content {
+        margin-left: 10px;
+        padding-left: 8px;
+    }
+
+    /* Instructor / descriptive headers */
+    .i-header,
+    .d-header,
+    .s-header {
+        font-size: 12px;
+    }
+
+    /* Table responsiveness */
+    .table-container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px; /* allows horizontal scroll instead of breaking layout */
+    }
+
+    th, td {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    /* Generate PDF button full width */
+    .gBtn {
+        width: 100%;
+        font-size: 12px;
+    }
+}

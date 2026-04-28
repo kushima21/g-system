@@ -1,0 +1,339 @@
+.main-setting-container {
+    width: 100%;
+    height: auto;
+}
+
+.main-box-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: fixed;
+}
+
+.left-right-box {
+    width: 25%;
+    height: 100%;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.setting-header-box {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 12px;
+}
+
+.info-container-box {
+    width: 100%;
+    height: 130px;
+    display: flex;
+}
+
+.info-container-box i {
+    font-size: 20px;
+    padding: 0 20px;
+    color: rgba(17, 17, 17, 0.595);
+   display: flex;
+   align-items: center;
+}
+
+.info-para {
+    padding: 0 10px;
+    padding-top: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.info-para h2{
+    font-size: 18px;
+}
+
+.info-para p {
+    font-size: 12px;
+    padding-top: 10px;
+}
+
+.right-container-box {
+    width: 100%;
+    height: 100%;
+    overflow-x: auto;
+}
+
+.right-header {
+    padding: 20px;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.profile-header {
+    padding-left: 20px;
+    font-size:  15px;
+    padding-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.profile-text {
+    padding-left: 20px;
+    font-size: 12px;
+    padding-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.profile-form-container {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+}
+
+.profile-form-box {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+
+.profile-form-box form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* each profile-info stays vertical */
+.profile-info {
+    display: flex;
+    flex-direction: column;
+}
+
+/* inputs & selects full width inside grid cell */
+.profile-form-box input,
+.profile-form-box select {
+    width: 50%;
+    height: 35px;
+    padding-left: 7px;
+    border-radius: 5px;
+    border: .5px solid gray;
+    margin-top: 5px;
+}
+
+
+.personal-header {
+    font-size:  15px;
+    padding-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.personal-subtext {
+    font-size: 12px;
+    padding-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.setting-Btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.setting-Btn button {
+    width: 80px;
+    height: 30px;
+    font-size: 12px;
+    border-radius: 7px;
+}
+
+.cancelBtn {
+    background: #fff;
+    border: 1px solid rgb(162, 161, 161);
+}
+
+.saveBtn {
+    border: none;
+    background: linear-gradient(#e72600, rgb(211, 60, 1));
+    font-size: 12px;
+    color: white;
+}
+
+.security-main-container {
+    padding-bottom: 50px;
+    width: 100%;
+    display: none;
+}
+
+.security-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.security-form form {
+       display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.security-info {
+      display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+
+.security-info input,
+.security-info select {
+    width: 45%;
+    height: 35px;
+    margin-top: 5px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: .5px solid gray;
+}
+
+.securityBtn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 15px;
+}
+
+.securityBtn button {
+    width: 80px;
+    height: 30px;
+    font-size: 12px;
+    border-radius: 7px;
+}
+
+
+/* ===================================== */
+/* RESPONSIVE SETTINGS PAGE */
+/* ===================================== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+    .left-right-box {
+        width: 30%;
+    }
+
+    .profile-form-box form,
+    .security-form form {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-form-box input,
+    .profile-form-box select,
+    .security-info input,
+    .security-info select {
+        width: 100%;
+    }
+
+    .right-header {
+        font-size: 24px;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .main-box-container {
+        flex-direction: column;
+        position: relative; /* remove fixed behavior only on mobile */
+        height: auto;
+    }
+
+    .left-right-box {
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 10px 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .setting-header-box {
+        display: none; /* hide big header on mobile */
+    }
+
+    .info-container-box {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .info-container-box i {
+        padding: 0;
+        margin-bottom: 5px;
+    }
+
+    .info-para h2 {
+        font-size: 14px;
+    }
+
+    .info-para p {
+        display: none; /* hide long description on mobile */
+    }
+
+    .right-container-box {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    .profile-form-box form,
+    .security-form form {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-form-box input,
+    .profile-form-box select,
+    .security-info input,
+    .security-info select {
+        width: 100%;
+    }
+
+    .setting-Btn,
+    .securityBtn {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .setting-Btn button,
+    .securityBtn button {
+        width: 100%;
+    }
+
+}
+
+
+/* Small Phones */
+@media (max-width: 480px) {
+
+    .right-header {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .profile-header,
+    .personal-header {
+        font-size: 14px;
+    }
+
+    .profile-text,
+    .personal-subtext {
+        font-size: 11px;
+    }
+
+}

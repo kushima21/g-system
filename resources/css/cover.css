@@ -1,0 +1,37 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            font-family: Arial, sans-serif;
+        }
+
+        .main-container {
+            width: 100%;
+            padding: 20px;
+        }
+
+        /* Make this the flex container so images go left & right */
+        .image-main-container {
+            width: 100%;
+            display: flex;
+            justify-content: space-between; /* left & right */
+            align-items: center; /* vertically centered */
+            margin-bottom: 20px;
+        }
+
+        .image-main-container img {
+            height: 100px;
+            width: 100px;
+        }
+
+        .header-container h2,
+        .header-container h3 {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
